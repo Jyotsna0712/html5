@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+    </style>
+</head>
+<script>
+    function validatePhone(){
+        let phone=document.getElementById("phone").value;
+
+        if(phone.length!=10 || isNaN(phone)){
+            document.getElementById("phoneMsg").innerHTML="Enter a valid phone number";
+        }
+        else{
+            document.getElementById("phoneMsg").innerHTML="Valid phone number"
+        }
+
+    }
+
+   function showFee() {
+    let fee = document.getElementById("event").value;
+
+    document.getElementById("fee").innerHTML =
+        "Event Fee: ₹" + fee;
+}
+
+
+    function submitForm()
+    {
+        alert("Submitted")
+    }
+
+    function countCharacters(){
+        let text =document.getElementById("feedback").value;
+        document.getElementById("charCount").innerHTML=
+        "Characters: "+text.length;
+    }
+
+
+
+
+</script>
+<body>
+    <form>
+        <h1>Event Registration Form</h1>
+        
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name">
+        <br>
+
+        <label>Email</label>
+        <input type="text" placeholder="Enter your email">
+        <br>
+
+        <label>Phone</label>
+        <input type="text" id="phone"
+                onblur="validatePhone()"
+                placeholder="Enter phonenumber">
+        <span id="phoneMsg"></span>
+
+        <br>
+        <br>
+        <label>Date</label>
+        <input type="date">
+        <br>
+
+        <label>Cultural Events </label>
+        <select id="event" onchange="showFee()">
+            <option value="150">Music Event</option>
+            <option value="150">Dance Event</option>
+            <option value="300">Food Festival</option>
+            <option value="300">Games zone</option>
+            <option value="250">Techincal Event </option>
+            <option value="250">Coding event</option>
+        </select>
+        <p id="fee"></p>
+        <br>
+
+        <label>Feedback</label>
+        <textarea id="feedback"
+                  rows="4"
+                  cols="40"
+                  onkeyup="countCharacters()"></textarea>
+        <p id="charCount">Characters:0</p>
+
+        <button tyoe="button"  onclick="submitForm()">Submit</button>
+    </form>
+</body>
+</html> 

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .boxx{
+            display:flex;
+            justify-content: space-between;
+        }
+        .box{
+            width:200px;
+            height:200px;
+            background:rgb(184, 124, 190);
+            animation: move 3s infinite alternate ease-in-out;
+        }
+        .box1{
+            width:200px;
+            height:200px;
+            background:rgb(184, 124, 190);
+            animation: move 3s infinite alternate ease-in-out;
+        }
+
+        .circle{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            width:200px;
+            height:200px;
+            border-radius: 50%;
+            background:blueviolet;
+            animation: bounce 1s infinite alternate;
+        }
+
+        @keyframes bounce{
+            from{
+                transform: translateY(0);
+            }
+            to{
+                transform: translateY(60px);
+            }
+        }
+
+        @keyframes move {
+            from{
+                transform: translateX(0);
+            }
+            to{
+                transform: translateX(300px);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+     <div class="boxx">
+        <div class="box"></div>
+        <div class="box1"></div>
+    </div>
+
+    <div class="circle"></div>
+  
+</body>
+</html>
